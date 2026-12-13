@@ -1,14 +1,12 @@
-'use strict';
-
-const {
+import {
   defineConfig,
   globalIgnores,
-} = require('@eslint/config-helpers');
+} from '@eslint/config-helpers';
 
-const mocha = require('eslint-plugin-mocha');
-const saneNode = require('eslint-config-sane-node');
+import mocha from 'eslint-plugin-mocha';
+import saneNode from 'eslint-config-sane-node';
 
-module.exports = defineConfig([
+export default defineConfig([
   saneNode,
   {
     files: [
