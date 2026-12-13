@@ -16,6 +16,7 @@
   },
   "license": "MIT",
   "author": "Kelly Selden",
+  "type": "module",
   "main": "index.js",
   "files": [
     "index.js"
@@ -25,7 +26,7 @@
   },
   "dependencies": {
     "@eslint/config-helpers": "0.7.0",
-    "eslint-config-sane-node": "^7.0.0",
+    "eslint-config-sane-node": "^8.0.0",
     "eslint-plugin-mocha": "^10.5.0"
   },
   "devDependencies": {
