@@ -24,7 +24,7 @@ export default defineConfig([
     rules: {
       ...mocha.configs.recommended.rules,
       'mocha/no-exclusive-tests': 'error',
-      'mocha/no-empty-description': 'off',
+      'mocha/no-empty-title': 'off',
     },
   },
   globalIgnores([
