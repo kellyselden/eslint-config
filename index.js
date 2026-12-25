@@ -17,12 +17,12 @@ export default defineConfig([
     },
   },
   {
-    ...mocha.configs.flat.recommended,
+    ...mocha.configs.recommended,
     files: [
       'test/**/*-test.js',
     ],
     rules: {
-      ...mocha.configs.flat.recommended.rules,
+      ...mocha.configs.recommended.rules,
       'mocha/no-exclusive-tests': 'error',
       'mocha/no-empty-description': 'off',
     },
